@@ -1,23 +1,16 @@
 {
-  "lastChangelogVersion": "0.79.1",
-  "defaultProvider": "google",
-  "defaultModel": "gemini-3.1-flash-lite",
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "opencode",
+  "defaultModel": "deepseek-v4-flash-free",
   "defaultThinkingLevel": "high",
   "enabledModels": [
-    "cloudflare-workers-ai/@cf/moonshotai/kimi-k2.6",
-    "cloudflare-workers-ai/@cf/qwen/qwen3-30b-a3b-fp8",
-    "cloudflare-workers-ai/@cf/nvidia/nemotron-3-120b-a12b",
     "cloudflare-workers-ai/@cf/google/gemma-4-26b-a4b-it",
     "google/gemini-3.1-flash-lite",
-    "groq/qwen/qwen3-32b",
     "groq/openai/gpt-oss-120b",
     "mistral/codestral-latest",
-    "mistral/devstral-2512",
-    "opencode/deepseek-v4-flash-free",
-    "opencode/mimo-v2.5-free",
-    "opencode/nemotron-3-ultra-free"
+    "radiance/qwen4"
   ],
   "enableInstallTelemetry": false,
   "theme": "dark",
-  "hideThinkingBlock": false
+  "hideThinkingBlock": true
 }
