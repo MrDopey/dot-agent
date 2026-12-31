@@ -39,16 +39,6 @@
   "disableBundledSkills": true,
   "hooks": {
     "SessionStart": [
-      {
-        "matcher": "*",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash '/opt/dot-agent/dot-claude/hooks/herdr-agent-state.sh' session",
-            "timeout": 10
-          }
-        ]
-      }
     ]
   },
   "disableAgentView": true,
