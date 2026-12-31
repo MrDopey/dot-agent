@@ -12,5 +12,11 @@
   ],
   "enableInstallTelemetry": false,
   "theme": "dark",
-  "hideThinkingBlock": false
+  "hideThinkingBlock": false,
+  "packages": [
+    "npm:@tintinweb/pi-subagents@0.27.0"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@tintinweb/pi-subagents@0.27.0\",\"scope\":\"user\"}": "0.27.0"
+  }
 }
