@@ -3,6 +3,7 @@ node_modules/
 agent/auth.json
 agent/extensions/herdr-agent-state.ts
 agent/models-store.json
+agent/npm/
 agent/sessions/
 agent/trust.json
 pi-session-*.html
