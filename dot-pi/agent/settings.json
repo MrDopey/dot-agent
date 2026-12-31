@@ -1,7 +1,7 @@
 {
-  "lastChangelogVersion": "1.10.0",
-  "defaultProvider": "opencode",
-  "defaultModel": "deepseek-v4-flash-free",
+  "lastChangelogVersion": "1.12.0",
+  "defaultProvider": "cloudflare-workers-ai",
+  "defaultModel": "@cf/zai-org/glm-5.3",
   "defaultThinkingLevel": "high",
   "enabledModels": [
     "cloudflare-workers-ai/@cf/google/gemma-4-26b-a4b-it",
@@ -12,5 +12,5 @@
   ],
   "enableInstallTelemetry": false,
   "theme": "dark",
-  "hideThinkingBlock": true
+  "hideThinkingBlock": false
 }
